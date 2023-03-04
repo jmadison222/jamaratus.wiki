@@ -15,7 +15,7 @@ If this doesn't work, see the System Dependencies section below.  If it did work
 
 ---
 == Available Commands
-The full list of available commands is:
+The full list of available commands is below.  Each command has 'help' as one of it's parameters, such as "evalx help".  Run any command with its help parameter to see how it works.  The commands that are linked below have the help text on a Wiki page for convenience.
 
 * *action* - Print a message in the format that tells the user to take an action. +
 * *announce* - Print the file header of the script that calls this function. +
@@ -36,10 +36,6 @@ The full list of available commands is:
 * *s3* - Manage S3 on AWS. +
 * *snow* - Manage Snowflake, the cloud-based relational database. +
 * *usage* - Print P1 in the 'usage' message format. +
-
-Each command has 'help' as one of it's parameters, such as "evalx help".  See the help for each command to understand its basic operation.
-
-As of 2023 Q1, I'm aspiring to make a page per command by the end of 2023, and a video per command in 2024.
 
 # System Dependencies
 If the commands don't work, there may be missing system dependencies or settings.  
