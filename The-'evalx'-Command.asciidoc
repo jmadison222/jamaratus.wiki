@@ -1,5 +1,8 @@
 # Help Text
 
+`> evalx help` - Run any command with the `help` parameter to see how it works:
+
+
 ```
 The 'eval' wrapper, mostly to echo the command first.
 
