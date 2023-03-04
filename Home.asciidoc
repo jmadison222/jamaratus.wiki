@@ -47,7 +47,7 @@ Try these:
 |===
 | *Bash* | Use the Bash shell.  I'm interested in making these work for other shells, but I live on bash, so that's what the scripts use.
 | *Python3* | The `python3` command must be on your system.  It does not need to be a particularly recent version.
-| *TERM=xterm* | Set the TERM varaible to `xterm`.  This is needed for the colors and line drawing to work.
+| *TERM=xterm* | Set the `TERM` varaible to `xterm`.  This is needed for the colors and line drawing to work.
 | *rlwrap* | This command must be present for the `prompt` command to function fully.  The `prompt` will still work, but it won't have history.  The `prompt` command is one of the slicker but more obscure aspects of the system, so you may or may not care.
 |===
 
