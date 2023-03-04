@@ -1,4 +1,5 @@
 # Help Text
+`> dfx help`
 
 ```
 dfx - The 'df' command with a much more readable format.
