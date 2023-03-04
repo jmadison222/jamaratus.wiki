@@ -1,0 +1,36 @@
+# Help Text
+
+`> scr help` - Run any command with the `help` parameter to see how it works:
+
+
+```
+Manage screen preferences, such as size and line wrap.
+
+    Your screen size and whether lines wrap can be adjusted with the 'scr'
+    command.  This assumes your screen is in a tool like Putty that can make
+    such adjustments.  Full size Windows IDEs, for example, generally can't.
+    The line wrapping may also vary with your terminal or IDE choice, but
+    is likely to work in more contexts.
+
+    The screen sizes are not an attempt to take over your whole screen.
+    Instead they try to take "most" of your screen, such that you can have
+    several screens overlapping and still see enough of each window to click
+    the one you need when you need it.  Your milage will obviously vary.
+
+Usage: scr <action:help> # Where action is:
+
+    help  Help by showing these instructions.  [default]
+
+    to    <location:cache>  Set the screen size to <location>, or the cache value.
+          cache  Use the last size stored in the cache.  [default]
+          retro   24 x 120 # Back to the old dumb terminal days!
+          small   40 x 160 # About a laptop screen.
+          medium  60 x 120 # About half a big monitor.
+          large   60 x 240 # About all of a big monitor.
+          mega    60 x 480 # About two big extended monitors.
+
+    wrap  (on|off) Set screen wrapping on or off.  Off trucates.
+```
+
+# Video
+Not yet produced.
