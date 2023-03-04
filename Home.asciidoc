@@ -42,10 +42,13 @@ As of 2023 Q1, I'm aspiring to make a page per command by the end of 2023, and a
 If the commands don't just work, there may be missing system dependencies or
 settings.  Try these:
 
-**Use bash** - These have only been tested thoroughly on bash.
+*Bash* - Use Bash.  I'm interested in making these work for other shells, but I live on bash, so that's what the scripts use.
 
-**Use TERM=xterm** - Set the TERM varaible to `xterm`.  It may work with other settings too.
+*Python3* - The `python3` command must be on your system.  It does not need to be a particularly recent version.
 
+*TERM=xterm* - Set the TERM varaible to `xterm`.  This is needed for the colors and line drawing to work.
+
+*rlwrap* - This command must be present for the `prompt` command to function fully.  The `prompt` will still work, but it won't have history.  The `prompt` command is one of the slicker but more obscure aspects of the system, so you may or may not care.
 
 # Use Within Scripts
 
