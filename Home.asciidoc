@@ -1,7 +1,8 @@
 # Installation
 
-On a robust system, you might have all the system dependencies in place, so let's just jump
-right in.  Do this:
+On a robust system, you might have all the system dependencies in place, so let's just jump right in.  
+
+Do this:
 
 * Put everything from the `scripts` directory into any directory in your PATH.
 * Run `. jamaratus` at your command line.  There is a space after that dot!
@@ -39,16 +40,16 @@ Each command has 'help' as one of it's parameters, such as "evalx help".  See th
 As of 2023 Q1, I'm aspiring to make a page per command by the end of 2023, and a video per command in 2024.
 
 # System Dependencies
-If the commands don't just work, there may be missing system dependencies or
-settings.  Try these:
+If the commands don't work, there may be missing system dependencies or settings.  
 
-*Bash* - Use Bash.  I'm interested in making these work for other shells, but I live on bash, so that's what the scripts use.
+Try these:
 
-*Python3* - The `python3` command must be on your system.  It does not need to be a particularly recent version.
-
-*TERM=xterm* - Set the TERM varaible to `xterm`.  This is needed for the colors and line drawing to work.
-
-*rlwrap* - This command must be present for the `prompt` command to function fully.  The `prompt` will still work, but it won't have history.  The `prompt` command is one of the slicker but more obscure aspects of the system, so you may or may not care.
+|===
+| *Bash* | Use the Bash shell.  I'm interested in making these work for other shells, but I live on bash, so that's what the scripts use.
+| *Python3* | The `python3` command must be on your system.  It does not need to be a particularly recent version.
+| *TERM=xterm* | Set the TERM varaible to `xterm`.  This is needed for the colors and line drawing to work.
+| *rlwrap* | This command must be present for the `prompt` command to function fully.  The `prompt` will still work, but it won't have history.  The `prompt` command is one of the slicker but more obscure aspects of the system, so you may or may not care.
+|===
 
 # Use Within Scripts
 
