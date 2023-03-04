@@ -14,12 +14,12 @@ If this doesn't work, see the System Dependencies section below.  If it did work
 
 The full list of available commands is:
 
-action - Print a message in the format that tells the user to take an action. +
-announce - Print the file header of the script that calls this function. +
-aspect - Manage the aspects that are common to functions. +
-cache - Manage cache files across other components. +
-clr - Colorize text, either the whole line, or within a line. +
-link:The-'dfx'-Command[dfx] - The 'df' command with a much more readable format.  (python3) +
+* action - Print a message in the format that tells the user to take an action. +
+* announce - Print the file header of the script that calls this function. +
+* aspect - Manage the aspects that are common to functions. +
+* cache - Manage cache files across other components. +
+* clr - Colorize text, either the whole line, or within a line. +
+* link:The-'dfx'-Command[dfx] - The 'df' command with a much more readable format.  (python3) +
 confirm - Return 0 or 1 based on user confirmation. +
 dir - Directory listing in various forms. +
 link:The-'evalx'-Command[evalx] - The 'eval' wrapper, mostly to echo the command first. +
