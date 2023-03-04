@@ -7,7 +7,7 @@ right in.  Do this:
 * Run `. jamaratus` at your command line.  There is a space after that dot!
 * Run `clr` to get the following output:
 
-image:https://user-images.githubusercontent.com/8136741/222900623-e0ff1b01-9ca7-41da-ab9c-666d82d9be2f.png[]
+image:https://user-images.githubusercontent.com/8136741/222900815-1e14f424-c44a-47a2-a61e-d7c1d4be1695.png[]
 
 If this doesn't work, see the System Dependencies section below.  If it did work, it means your system configuration is well aligned to the needs of these utilities and they should all work well.
 
