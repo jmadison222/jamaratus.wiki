@@ -51,9 +51,9 @@ Once things are working on the command line, use the scripts within your scripts
 
 * Put the following string at the top of any shell script:
 
-````
+```
 . jamaratus
-````
+```
 
 Then use the commands within the script just as you would at the command line.
 
