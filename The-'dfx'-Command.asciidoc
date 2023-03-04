@@ -1,6 +1,6 @@
 # Help Text
 
-`> dfx help`
+`> dfx help` - Run any command with the `help` parameter to see how it works:
 
 ```
 dfx - The 'df' command with a much more readable format.
