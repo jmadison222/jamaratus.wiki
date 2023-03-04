@@ -1,3 +1,4 @@
+---
 # Installation
 
 On a robust system, you might have all the system dependencies in place, so let's just jump right in.  
@@ -12,6 +13,8 @@ image:https://user-images.githubusercontent.com/8136741/222900815-1e14f424-c44a-
 
 If this doesn't work, see the System Dependencies section below.  If it did work, it means your system configuration is well aligned to the needs of these utilities and they should all work well.
 
+---
+== Available Commands
 The full list of available commands is:
 
 * *action* - Print a message in the format that tells the user to take an action. +
@@ -50,6 +53,7 @@ Try these:
 | *rlwrap* | This command must be present for the `prompt` command to function fully.  The `prompt` will still work, but it won't have history.  The `prompt` command is one of the slicker but more obscure aspects of the system, so you may or may not care.
 |===
 
+---
 # Use Within Scripts
 
 Once things are working on the command line, use the scripts within your scripts by doing this:
