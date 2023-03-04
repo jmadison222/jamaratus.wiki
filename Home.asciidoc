@@ -14,6 +14,10 @@ If this doesn't work, see the System Dependencies section below.  If it did work
 
 The full list of available commands is:
 
+dfx - The 'df' command with a much more readable format.  (python3) +
+evalx - The 'eval' wrapper, mostly to echo the command first.
+
+
 ```
 action # Print a message in the format that tells the user to take an action.
 announce # Print the file header of the script that calls this function.
@@ -22,7 +26,6 @@ cache # Manage cache files across other components.
 clr # Manage screen colors.  (printf)
 confirm # Return 0 or 1 based on user confirmation.
 dir # Directory listing in various forms.
-evalx # The 'eval' wrapper, mostly to echo the command first.
 g # The 'git' wrapper.
 krb # Manage Kerberos.  (kinit, klist, kdestroy)
 line1 # The first-level visual break.  (tput cols, perl, clr)
