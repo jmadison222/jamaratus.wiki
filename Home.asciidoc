@@ -14,7 +14,7 @@ If this doesn't work, see the System Dependencies section below.  If it did work
 
 The full list of available commands is:
 
-link:The-'dfx'-Command[dfx] - The 'df' command with a much more readable format.  (python3) +
+link:The-'dfx'-Command[dfx] - The 'df' command with a much more readable format.  (python3)
 link:The-'evalx'-Command[evalx] - The 'eval' wrapper, mostly to echo the command first.
 
 ```
