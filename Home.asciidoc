@@ -1,16 +1,16 @@
 ---
-== Installation
+= Installation
 
 On a robust system, you might have all the system dependencies in place, so let's just jump right in.  If it doesn't work by jumping right in, see the System Dependencies section below.
 
-=== Expert Install
+== Expert Install
 Listen...it's just a bunch of scripts.  If you've been doing Linux for a while, you know how this goes, and you have your own opinion on where you want script libraries like this, so do the following in whatever preferred fashion you have for external scripting libraries like this one:
 
 * Copy everything from the `scripts` directory to some directory in your path.
 * Point `JAMARATUS_HOME` at that location, either manually, or in `.bashrc`, or in `.bash_profile`.
 * Do `. jamaratus` to source the scripts either into your interactive session or your own scripts.
 
-=== Beginner Install
+== Beginner Install
 If the expert install seems vague, do the following steps and it will work.  The following steps dictate the outcome, but it keeps it simple for you, so do the following:
 
 ```
@@ -29,7 +29,7 @@ If you need the JamAratus functions in a script, put the following line in the s
 . jamaratus
 ```
 
-=== Installation Testing
+== Installation Testing
 Run the following commands in the fresh session to see if everything is working.
 
 Run `clr`.  This is the color management command.  You should get the following output:
@@ -43,7 +43,7 @@ Run `dfx`.  This is the extended version of `df`.  You should get something like
 TODO
 
 ---
-== Commands
+= Commands
 The full list of available commands is below.  Each command has 'help' as one of it's parameters, such as "evalx help".  Run any command with its help parameter to see how it works.  The commands that are linked below have the help text on a Wiki page for convenience.
 
 * *action* - Print a message in the format that tells the user to take an action. +
@@ -79,7 +79,7 @@ If the commands don't work, there may be missing system dependencies or settings
 |===
 
 ---
-# Use Within Scripts
+= Use Within Scripts
 
 Once things are working on the command line, use the scripts within your scripts by doing this:
 
@@ -92,6 +92,6 @@ Once things are working on the command line, use the scripts within your scripts
 Then use the commands within the script just as you would at the command line.
 
 ---
-# About the Name
+= About the Name
 
 To __jam__ is to play musical instruments with great intensity.  An __apparatus__ is the technical equipment and instruments needed for a particular activity or purpose.  __Jamaratus__ is a collection of Linux shell utilities that make your command line rock!  JAM is also the initials of the original author of this system, so some reverse engineering is at play!
