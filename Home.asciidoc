@@ -36,11 +36,13 @@ Run `clr`.  This is the color management command.  You should get the following 
 
         image:https://user-images.githubusercontent.com/8136741/222900815-1e14f424-c44a-47a2-a61e-d7c1d4be1695.png[]
 
-If this doesn't work, see the System Dependencies section below.  If it did work, you probably have all the right bash and terminal settings in place.
+If this doesn't work, see the System Dependencies section below.  If it did work, you probably have all the right bash and terminal dependencies in place.
 
 Run `dfx`.  This is the extended version of `df`.  You should get something like the following output:
 
-TODO
+        image:https://user-images.githubusercontent.com/8136741/223306154-82764926-bfaa-4028-a583-6925184b3ccf.png[]
+
+If this doesn't work, see the System Dependencies section below.  If it did work, you probably have all the right Python dependencies in place.
 
 ---
 = Commands
