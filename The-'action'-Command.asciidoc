@@ -1,6 +1,6 @@
 # Help Text
 
-`> action help` - Run any command with the `help` parameter to see how it works:
+`> action help`
 
 ```
 Print text in the color that tells the user to take an action.
