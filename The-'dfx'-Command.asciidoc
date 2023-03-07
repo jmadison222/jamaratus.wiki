@@ -3,7 +3,7 @@
 `> dfx help` - Run any command with the `help` parameter to see how it works:
 
 ```
-dfx - The 'df' command with a much more readable format.
+The 'df' command with a more readable format.
 
     The 'df' command produces output that can be hard to decipher.  The
     'dfx' command formats the numbers, changes the column order to put the
