@@ -81,21 +81,13 @@ If the commands don't work, there may be missing system dependencies or settings
 | *Python3* | The `python3` command must be on your system.  It does not need to be a particularly recent version.
 | *TERM=xterm* | Set the `TERM` varaible to `xterm`.  This is needed for the colors and line drawing to work.
 | *rlwrap* | This command must be present for the `prompt` command to function fully.  The `prompt` will still work, but it won't have history.  The `prompt` command is one of the slicker but more obscure aspects of the system, so you may or may not care.
-| 120 screen width | Commands may take the liberty of going up to 120 characters wide.  Most commands try to stay within 80.
+| *120 screen width* | Commands may take the liberty of going up to 120 characters wide.  Most commands try to stay within 80.
 |===
 
 ---
-= Use Within Scripts
+= Customizations
 
-Once things are working on the command line, use the scripts within your scripts by doing this:
-
-* Put the following string at the top of any shell script:
-
-```
-. jamaratus
-```
-
-Then use the commands within the script just as you would at the command line.
+*Naming conflicts* - If the name of any JamAratus command conflicts with another command in your system, go into the `_*.sh` file with the corresponding name, and on the fourth line of the script, rename the function.  It's up to you if you want to rename the file itself--that doesn't matter.
 
 ---
 = About the Name
