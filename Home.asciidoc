@@ -18,14 +18,14 @@ This project is just a bunch of scripts.  If you've been doing Linux for a while
 If the expert install seems vague, do the following steps and it will work.  The following steps dictate the outcome, but it keeps it simple for you, so do the following:
 
 ```
-cd
+cd ~
 git clone https://github.com/jmadison222/jamaratus.git
 echo 'export JAMARATUS_HOME="~/jamaratus/scripts"' >> .bash_profile
 echo 'export PATH=$JAMARATUS_HOME:$PATH' >> .bash_profile
-echo 'jamaratus' >> .bash_profile
+echo '. jamaratus' >> .bash_profile
 ```
 
-Exit your session and start a new one.  It will pick up the variables and bring all the JamAratus functions into your session.
+Exit your session and start a new one.  It will pick up the variables and bring all the JamAratus commands into your session.
 
 If you need the JamAratus functions in a script, put the following line in the script, at or toward the top:
 
