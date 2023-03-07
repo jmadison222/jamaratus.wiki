@@ -1,6 +1,6 @@
 # Help Text
 
-`> evalx help` - Run any command with the `help` parameter to see how it works:
+`> evalx help`
 
 
 ```
