@@ -1,6 +1,6 @@
 # Help Text
 
-`> scr help` - Run any command with the `help` parameter to see how it works:
+`> scr help`
 
 
 ```
