@@ -1,0 +1,27 @@
+# Help Text
+
+`> action help` - Run any command with the `help` parameter to see how it works:
+
+```
+Print text in the color that tells the user to take an action.
+
+    This command prints text in the color that tells the user to do something.
+    By using a consistent color as a call to action, and using that color
+    only when a user action is needed, we get the user in the habit of
+    knowing they need to do something when they see the color.
+
+    Always use quotes on the string to print.
+
+Examples:
+
+    action "Cycle your session to pick up the changes."
+
+Usage: action <action:star> # Where action is:
+
+    help  Help by showing these instructions.
+    *     Print the message given in the first parameter.
+
+```
+
+# Video
+Not yet produced.
