@@ -8,7 +8,7 @@ toc::[]
 On a robust system, you might have all the system dependencies in place, so let's just jump right in.  If it doesn't work by jumping right in, see the System Dependencies section below.
 
 == Expert Install
-This project is just a bunch of scripts.  If you've been doing Linux for a while, you know how this goes, and you have your own opinion on where you want script libraries like this, so do the following in whatever preferred fashion you have for external scripting libraries like this one:
+This project is just a bunch of scripts.  If you've been doing Linux for a while, you know how this goes.  Do the following in whatever fashion you prefer for external scripting libraries like this one:
 
 * Copy everything from the `scripts` directory to some directory in your path.
 * Point `JAMARATUS_HOME` at that location, either manually, or in `.bashrc`, or in `.bash_profile`.
