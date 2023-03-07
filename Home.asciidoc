@@ -52,12 +52,12 @@ If this doesn't work, see the System Dependencies section below.  If it did work
 = Commands
 The full list of available commands is below.  Each command has 'help' as one of it's parameters, such as "evalx help".  Run any command with its help parameter to see how it works.  The commands that are linked below have the help text on a Wiki page for convenience.
 
-* *action* - Print a message in the format that tells the user to take an action. +
+* *link:The-'action'-Command[action]* - Print text in the color that tells the user to take an action. +
 * *announce* - Print the file header of the script that calls this function. +
 * *aspect* - Manage the aspects that are common to functions. +
 * *cache* - Manage cache files across other components. +
 * *clr* - Colorize text, either the whole line, or within a line. +
-* *link:The-'dfx'-Command[dfx]* - The 'df' command with a much more readable format.  (python3) +
+* *link:The-'dfx'-Command[dfx]* - The 'df' command with a more readable format. +
 * *confirm* - Return 0 or 1 based on user confirmation. +
 * *dir* - Directory listing in various forms. +
 * *link:The-'evalx'-Command[evalx]* - The 'eval' wrapper, mostly to echo the command first. +
