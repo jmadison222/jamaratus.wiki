@@ -50,7 +50,7 @@ If this doesn't work, see the System Dependencies section below.  If it did work
 
 ---
 = Commands
-The full list of available commands is:
+The full list of commands is shown.  Click the link to see the help text and other information about the command.
 
 * *link:The-'action'-Command[action]* - Print text in the color that tells the user to take an action. +
 * *link:The-'announce'-Command[announce]* - Print the file header of the script that calls this function. +
@@ -73,8 +73,7 @@ The full list of available commands is:
 * *snow* - Manage Snowflake, the cloud-based relational database. +
 * *usage* - Print P1 in the 'usage' message format. +
 
-*The 'help' Parameter* - Each command has 'help' as one of it's parameters, such as "evalx help".  Run any command with 'help' to see how it works.  The help text is shown on the pages linked to each command in the above list.  This makes 'help' a reserved word in the first position, so you can never do things like 'line1 help' and expect it to print the word 'help', but instead it will give you the help screen.
-
+*The 'help' Parameter* - Each command has 'help' as a reserved argument to its first parameter, such as "evalx help".  Run any command with 'help' to see how it works.
 
 # System Dependencies
 If the commands don't work, there may be missing system dependencies or settings.  The dependencies are listed in descending order of likelihood of being an issue.
