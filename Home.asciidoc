@@ -3,6 +3,7 @@
 // Move the help paragraph to a different section now that the commands are at the top.
 // Move to heading level two.
 // Get the standard header in here.
+// Limit the TOC to just the top level.
 
 :toc: macro
 
