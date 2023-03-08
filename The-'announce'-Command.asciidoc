@@ -1,0 +1,37 @@
+# Help Text
+
+`> announce help`
+
+```
+Print the file header of the script that calls this function.
+
+    This function assumes that the first three lines of a Bash script are
+    comment lines that briefly describe the script.  This function prints
+    those three lines.  The is very useful when you have lots of scripts
+    and lots going on in them so that as each one is run, the three-line
+    header is shown on the screen, and in a color that is distinct from
+    most other screen content.
+
+Example:
+
+    > cat foobar
+    ######################################################################
+    # This is the foobar script
+    ######################################################################
+    . jamaratus
+    announce
+    echo "Hello World!"
+    > foobar
+    ######################################################################
+    # This is the foobar script
+    ######################################################################
+    Hello World!
+
+Usage: announce <action:> # Where action is:
+
+    help  Help by showing these instructions.
+
+```
+
+# Video
+Not yet produced.
