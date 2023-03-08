@@ -1,3 +1,9 @@
+// Do the colors picture again.
+// Move commands up.
+// Move the help paragraph to a different section now that the commands are at the top.
+// Move to heading level two.
+// Get the standard header in here.
+
 :toc: macro
 
 toc::[] 
