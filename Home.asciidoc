@@ -58,7 +58,7 @@ ____
 *link:The-'announce'-Command[announce]* - Print the file header of the script that calls this function. +
 ____
 
-*aspect* - Manage the aspects that are common to functions. +
+* *aspect* - Manage the aspects that are common to functions. +
 * *bail* - Generate kill statements for all processes but the current terminal. +
 * *cache* - Manage cache files across other components. +
 * *clr* - Colorize text, either the whole line, or within a line. +
