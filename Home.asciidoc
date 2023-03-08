@@ -53,7 +53,7 @@ If this doesn't work, see the System Dependencies section below.  If it did work
 The full list of available commands is below.  Each command has 'help' as one of it's parameters, such as "evalx help".  Run any command with its help parameter to see how it works.  The commands that are linked below have the help text on a Wiki page for convenience.
 
 * *link:The-'action'-Command[action]* - Print text in the color that tells the user to take an action. +
-* *announce* - Print the file header of the script that calls this function. +
+* *link:The-'announce'-Command[announce]* - Print the file header of the script that calls this function. +
 * *aspect* - Manage the aspects that are common to functions. +
 * *cache* - Manage cache files across other components. +
 * *clr* - Colorize text, either the whole line, or within a line. +
