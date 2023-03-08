@@ -50,7 +50,7 @@ If this doesn't work, see the System Dependencies section below.  If it did work
 
 ---
 = Commands
-The full list of available commands is below.  Each command has 'help' as one of it's parameters, such as "evalx help".  Run any command with its help parameter to see how it works.  The commands that are linked below have the help text on a Wiki page for convenience.
+The full list of available commands is:
 
 * *link:The-'action'-Command[action]* - Print text in the color that tells the user to take an action. +
 * *link:The-'announce'-Command[announce]* - Print the file header of the script that calls this function. +
@@ -72,6 +72,9 @@ The full list of available commands is below.  Each command has 'help' as one of
 * *link:The-'scr'-Command[scr]* - Manage screen preferences, such as size and line wrap. +
 * *snow* - Manage Snowflake, the cloud-based relational database. +
 * *usage* - Print P1 in the 'usage' message format. +
+
+*The 'help' Parameter* - Each command has 'help' as one of it's parameters, such as "evalx help".  Run any command with 'help' to see how it works.  The help text is shown on the pages linked to each command in the above list.  This makes 'help' a reserved word in the first position, so you can never do things like 'line1 help' and expect it to print the word 'help', but instead it will give you the help screen.
+
 
 # System Dependencies
 If the commands don't work, there may be missing system dependencies or settings.  The dependencies are listed in descending order of likelihood of being an issue.
