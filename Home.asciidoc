@@ -54,10 +54,8 @@ The full list of commands is shown.  Click the link to see the help text and oth
 
 [quote]
 ____
-*link:The-'action'-Command[action]* - Print text in the color that tells the user to take an action.
-*link:The-'announce'-Command[announce]* - Print the file header of the script that calls this function.
-____
-
+*link:The-'action'-Command[action]* - Print text in the color that tells the user to take an action. +
+*link:The-'announce'-Command[announce]* - Print the file header of the script that calls this function. + 
 *aspect* - Manage the aspects that are common to functions. +
 *bail* - Generate kill statements for all processes but the current terminal. +
 *cache* - Manage cache files across other components. +
@@ -78,6 +76,7 @@ ____
 *link:The-'scr'-Command[scr]* - Manage screen preferences, such as size and line wrap. +
 *snow* - Manage Snowflake, the cloud-based relational database. +
 *usage* - Print P1 in the 'usage' message format. +
+____
 
 *The 'help' Parameter* - Each command has 'help' as a reserved argument to its first parameter, such as "evalx help".  Run any command with 'help' to see how it works.
 
