@@ -75,6 +75,7 @@ The full list of commands is shown.  Click the link to see the help text and oth
 
 *The 'help' Parameter* - Each command has 'help' as a reserved argument to its first parameter, such as "evalx help".  Run any command with 'help' to see how it works.
 
+---
 # System Dependencies
 If the commands don't work, there may be missing system dependencies or settings.  The dependencies are listed in descending order of likelihood of being an issue.
 
