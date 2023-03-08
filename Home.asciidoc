@@ -78,13 +78,11 @@ The full list of commands is shown.  Click the link to see the help text and oth
 # System Dependencies
 If the commands don't work, there may be missing system dependencies or settings.  The dependencies are listed in descending order of likelihood of being an issue.
 
-|===
-| *Bash* | Use the Bash shell.  Other shells are on the roadmap, but currently Bash is the only supported shell.
-| *Python3* | The `python3` command must be on your system.  It does not need to be a particularly recent version.
-| *TERM=xterm* | Set the `TERM` varaible to `xterm`.  This is needed for the colors and line drawing to work.
-| *rlwrap* | This command must be present for the `prompt` command to function fully.  The `prompt` will still work, but it won't have history.  The `prompt` command is one of the slicker but more obscure aspects of the system, so you may or may not care.
-| *120 screen width* | Commands may take the liberty of going up to 120 characters wide.  Most commands try to stay within 80.
-|===
+* *Bash* - Use the Bash shell.  Other shells are on the roadmap, but currently Bash is the only supported shell.
+* *Python3* - The `python3` command must be on your system.  It does not need to be a particularly recent version.
+* *TERM=xterm* - Set the `TERM` varaible to `xterm`.  This is needed for the colors and line drawing to work.
+* *rlwrap* - This command must be present for the `prompt` command to function fully.  The `prompt` will still work, but it won't have history.  The `prompt` command is one of the slicker but more obscure aspects of the system, so you may or may not care.
+* *120 screen width* - Commands may take the liberty of going up to 120 characters wide.  Most commands try to stay within 80.
 
 ---
 = Customizations
