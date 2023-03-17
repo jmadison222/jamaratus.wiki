@@ -31,9 +31,9 @@ This project is just a bunch of scripts.  If you've been doing Linux for a while
 If the expert install seems vague, do the following steps and it will work.  The following steps dictate the outcome, but it keeps it simple for you, so do the following:
 
 ```
-cd ~
+cd $HOME
 git clone https://github.com/jmadison222/jamaratus.git
-echo 'export JAMARATUS_HOME="~/jamaratus/scripts"' >> .bash_profile
+echo 'export JAMARATUS_HOME="$HOME/jamaratus/scripts"' >> .bash_profile
 echo 'export PATH=$JAMARATUS_HOME:$PATH' >> .bash_profile
 echo '. jamaratus' >> .bash_profile
 
