@@ -36,6 +36,7 @@ git clone https://github.com/jmadison222/jamaratus.git
 echo 'export JAMARATUS_HOME="~/jamaratus/scripts"' >> .bash_profile
 echo 'export PATH=$JAMARATUS_HOME:$PATH' >> .bash_profile
 echo '. jamaratus' >> .bash_profile
+
 ```
 
 Exit your session and start a new one.  It will pick up the variables and bring all the JamAratus commands into your session.
