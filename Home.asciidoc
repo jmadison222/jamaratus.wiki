@@ -83,8 +83,8 @@ ____
 *jams* - List the commands of the JamAratus system and their descriptions. + 
 *g* - The 'git' wrapper. +
 *krb* - Manage Kerberos.  (kinit, klist, kdestroy) +
-*line1* - The first-level visual break.  (tput cols, perl, clr) +
-*line2* - The second-level message within line1.  (clr) +
+*link:The-'line1'-Command[line1]* - Print a line the width of the screen and an optional message. +
+*link:The-'line2'-Command[line2]* - Print a short line and optional message after the 'line1' command. +
 *popdx* - The 'popd' wrapper, mostly to hide the echo to stdout. +
 *prompt* - Run some other function in prompt mode. +
 *pushdx* - The 'pushd' wrapper, mostly to hide the echo to stdout. +
