@@ -74,7 +74,7 @@ ____
 *bail* - Generate kill statements for all processes but the current terminal. +
 *cache* - Manage cache files across other components. +
 *clr* - Colorize text, either the whole line, or within a line. +
-*confirm* - Return 0 or 1 based on user confirmation. +
+*link:The-'confirm'-Command[confirm]* - Return 0 or 1 based on user confirmation. +
 *crypto* - Encode and decode using various cryptography and encoding tools. +
 *link:The-'dfx'-Command[dfx]* - The 'df' command with a more readable format. +
 *dir* - Directory listing in various forms. +
