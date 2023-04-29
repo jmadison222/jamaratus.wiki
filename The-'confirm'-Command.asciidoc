@@ -1,0 +1,27 @@
+# Help Text
+
+`> confirm help`
+
+```
+Return 0 or 1 based on user confirmation.
+
+    When you make your own scripts, sometimes you want to make sure the user
+    really intended the course of action, such as when things will be
+    deleted.  This script allows you to prompt the user.  Use it in an "if"
+    statement as shown:
+
+        if confirm; then
+            echo "Yes"
+        else
+            echo "No"
+        fi
+
+Usage: confirm <action:ask> # Where action is:
+
+    ask   Ask the user to confirm.  [default]
+    help  Help by showing these instructions.
+
+```
+
+# Video
+Not yet produced.
