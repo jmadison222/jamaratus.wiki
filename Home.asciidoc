@@ -79,7 +79,7 @@ ____
 *link:The-'dfx'-Command[dfx]* - The 'df' command with a more readable format. +
 *dir* - Directory listing in various forms. +
 *link:The-'evalx'-Command[evalx]* - The 'eval' wrapper, mostly to echo the command first. +
-*grepx* +
+*grepx* - Make using grep faster, easier, and vividly colorized. +
 *jams* - List the commands of the JamAratus system and their descriptions. + 
 *g* - The 'git' wrapper. +
 *krb* - Manage Kerberos.  (kinit, klist, kdestroy) +
