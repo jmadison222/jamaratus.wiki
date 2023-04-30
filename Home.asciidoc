@@ -66,7 +66,7 @@ If this doesn't work, see the System Dependencies section below.  If it did work
 == Commands
 The full list of commands is shown.  Click the link to see the help text and other information about the command.
 
-[header]
+[%header]
 |===
 | Command                                 | Nature | Coolness | Description
 | *link:The-'action'-Command[action]*     | Script | Low      | Print text in the color that tells the user to take an action.
