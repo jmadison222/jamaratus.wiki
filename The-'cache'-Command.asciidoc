@@ -1,0 +1,37 @@
+link:Home#commands[Command List]
+
+# Help Text
+
+`> cache help`
+
+```
+Manage cache files at the user account level on the current server.
+
+    Often you would like your shell scripts and functions to remember your
+    preferences.  The 'cache' command does that.  It writes the preferences
+    to the home directory of the current user.  The reason this is useful
+    is that you often run many sessions as the same user on the same
+    machine, and you want those preferences across those sessions.
+
+    The 'set' action will create the cache file if it does not exist.  This
+    saves us from needing an independent creation command, but means that if
+    you make a mistake with a 'set', you have to fix the mistake by manually
+    deleting the cache file.
+
+    The [value] can be blank as a legitimate value to store.  Do this with
+    quotes so there is no ambiguity.
+
+Usage: cache <action:help> # Where action is:
+
+    default  <sol> <item> [value]  Set the cache but don't overwrite it.
+    flush    Delete all cache files.
+    help     Help by showing these instructions.  [default]
+    get      <sol> <item>  Get the <value> stored in <item> for the <sol>ution.
+    set      <sol> <item> [value]  Put the <value> as the <item> for the <sol>ution.
+    show     [sol]  Show cache files and contents filtered on [sol].
+    unset    Delete the cache file for <item> for the <sol>ution.
+
+```
+
+# Video
+Not yet produced.
