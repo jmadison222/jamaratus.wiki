@@ -16,14 +16,14 @@ Example:
 
     > cat foobar
     ######################################################################
-    # This is the foobar script
+    # This is the foobar script.
     ######################################################################
     . jamaratus
     announce
     echo "Hello World!"
     > foobar
     ######################################################################
-    # This is the foobar script
+    # This is the foobar script.
     ######################################################################
     Hello World!
 
