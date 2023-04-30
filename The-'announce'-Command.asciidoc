@@ -14,15 +14,17 @@ Print the file header of the script that calls this function.
     header is shown on the screen, and in a color that is distinct from
     most other screen content.
 
-Example:
+Examples:
 
-    > cat foobar
+    > cat foobar # Assume you have some script with the following content.
     ######################################################################
     # This is the foobar script.
     ######################################################################
     . jamaratus
     announce
     echo "Hello World!"
+
+    # The header will appear in the color for announcements.
     > foobar
     ######################################################################
     # This is the foobar script.
