@@ -66,11 +66,14 @@ If this doesn't work, see the System Dependencies section below.  If it did work
 == Commands
 The full list of commands is shown.  Click the link to see the help text and other information about the command.
 
-[%header,width=100%]
+[header]
 |===
-| Command | Nature | Description
-| *link:The-'action'-Command[action]*     | TODO | Print text in the color that tells the user to take an action.
-| *link:The-'announce'-Command[announce]* | TODO | Print the file header of the script that calls this function.
+| Command                                 | Nature | Description
+| *link:The-'action'-Command[action]*     | Script | Print text in the color that tells the user to take an action.
+| *link:The-'announce'-Command[announce]* | Script | Print the file header of the script that calls this function.
+| *aspect*                                | Script | Manage the aspects that are common to functions. +
+| *bail*                                  | Prompt | Generate kill statements for all processes but the current terminal.
+
 |===
 
 
