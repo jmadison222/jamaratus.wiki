@@ -68,23 +68,19 @@ The full list of commands is shown.  Click the link to see the help text and oth
 
 [header]
 |===
-| Command                                 | Nature | Description
-| *link:The-'action'-Command[action]*     | Script | Print text in the color that tells the user to take an action.
-| *link:The-'announce'-Command[announce]* | Script | Print the file header of the script that calls this function.
-| *aspect*                                | Script | Manage the aspects that are common to functions. +
-| *bail*                                  | Prompt | Generate kill statements for all processes but the current terminal.
+| Command                                 | Nature | Cool   | Description
+| *link:The-'action'-Command[action]*     | Script | Low    | Print text in the color that tells the user to take an action.
+| *link:The-'announce'-Command[announce]* | Script | Low    | Print the file header of the script that calls this function.
+| *aspect*                                | Script | Low    | Manage the aspects that are common to functions.
+| *bail*                                  | Prompt | High   | Generate kill statements for all processes but the current terminal.
+| *cache*                                 | Script | High   | Manage cache files across other components.
+| *clr*                                   | Script | Medium | Colorize text, either the whole line, or within a line.
 
 |===
 
 
 [quote]
 ____
-*link:The-'action'-Command[action]* - Print text in the color that tells the user to take an action. +
-*link:The-'announce'-Command[announce]* - Print the file header of the script that calls this function. + 
-*aspect* - Manage the aspects that are common to functions. +
-*bail* - Generate kill statements for all processes but the current terminal. +
-*cache* - Manage cache files across other components. +
-*clr* - Colorize text, either the whole line, or within a line. +
 *link:The-'confirm'-Command[confirm]* - Return 0 or 1 based on user confirmation. +
 *crypto* - Encode and decode using various cryptography and encoding tools. +
 *link:The-'dfx'-Command[dfx]* - The 'df' command with a more readable format. +
