@@ -73,7 +73,7 @@ The full list of commands is shown.  Click the link to see the help text and oth
 | *link:The-'announce'-Command[announce]* | Script | Low      | Print the file header of the script that calls this function.
 | *aspect*                                | Script | Utility  | Manage the aspects that are common to functions.
 | *bail*                                  | Prompt | High     | Generate kill statements for all processes but the current terminal.
-| *link:The-'confirm'-Command[cache]*     | Script | High     | Manage cache files across other components.
+| *link:The-'cache'-Command[cache]*       | Script | High     | Manage cache files across other components.
 | *clr*                                   | Script | Medium   | Colorize text, either the whole line, or within a line.
 | *link:The-'confirm'-Command[confirm]*   | Script | Medium   | Return 0 or 1 based on user confirmation.
 | *crypto*                                | Demo   | High     | Encode and decode using various cryptography and encoding tools.
