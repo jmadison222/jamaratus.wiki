@@ -1,3 +1,5 @@
+link:Home#commands[Command List]
+
 # Help Text
 
 `> line2 help`
