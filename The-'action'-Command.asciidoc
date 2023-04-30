@@ -1,3 +1,5 @@
+| link:wiki#commands[<< Command List] |
+
 # Help Text
 
 `> action help`
