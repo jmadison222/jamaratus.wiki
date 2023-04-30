@@ -66,6 +66,12 @@ If this doesn't work, see the System Dependencies section below.  If it did work
 == Commands
 The full list of commands is shown.  Click the link to see the help text and other information about the command.
 
+|===
+| *link:The-'action'-Command[action]*     | TODO | Print text in the color that tells the user to take an action.
+| *link:The-'announce'-Command[announce]* | TODO | Print the file header of the script that calls this function.
+|===
+
+
 [quote]
 ____
 *link:The-'action'-Command[action]* - Print text in the color that tells the user to take an action. +
