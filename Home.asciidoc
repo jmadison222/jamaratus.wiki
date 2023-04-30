@@ -95,8 +95,6 @@ The full list of commands is shown.  Click the link to see the help text and oth
 | *usage*                                 | Script | Low      | Print P1 in the 'usage' message format.
 |===
 
-____
-
 *The 'help' Parameter* - Each command has 'help' as a reserved argument to its first parameter, such as "evalx help".  Run any command with 'help' to see how it works.
 
 ---
