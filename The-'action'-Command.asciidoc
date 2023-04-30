@@ -1,4 +1,4 @@
-| link:wiki#commands[<< Command List] |
+link:Home#commands[Command List]
 
 # Help Text
 
