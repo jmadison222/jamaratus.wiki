@@ -2,28 +2,28 @@ link:Home#commands[Command List]
 
 # Help Text
 
-`> action help`
+`> action bail`
 
 ```
-Print text in the color that tells the user to take an action.
+Generate kill statements for all processes but the current terminal.
 
-    This command prints text in the color that tells the user to do
-    something.  By using a consistent color as a call to action, and using
-    that color only when a user action is needed, we get the user in the
-    habit of knowing they need to do something when they see the color.
+    This script is intended for situations where you launch lots of parallel
+    processes, and something goes wrong.  But the nature of the failure does
+    not end the processes.  You then need to kill lots of processes yourself.
 
-    For predictable results, use quotes around the text to print.
+    This script will NOT actually kill processes.  It follows the rule of not
+    automating destructive actions.  It does everything up to that final
+    step, but leaves it to you to actually execute the kill commands by
+    pasting them in some terminal session.
 
-Examples:
+    It is a bit of a blunt instrument.  The only thing it tries not to kill
+    is your terminal and things that are likely part of your interactive
+    session, such as security daemons.  Everything else gets on the list.
 
-    # The message will appear in the color for actions.
-    > action "Cycle your session to pick up the changes."
-    Cycle your session to pick up the changes.
-
-Usage: action <action:star> # Where action is:
+Usage: bail <action:list> # Where action is:
 
     help  Help by showing these instructions.
-    *     Print the message given in the first parameter.  [default]
+    list  List the commands to kill all but the current terminal.  [default]
 
 ```
 
