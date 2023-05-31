@@ -68,33 +68,33 @@ The full list of commands is shown.  Click the link to see the help text and oth
 
 [%header]
 |===
-| Command                                 | Nature | Coolness | Description
-| *link:The-'action'-Command[action]*     | Script | Low      | Print text in the color that tells the user to take an action.
-| *link:The-'announce'-Command[announce]* | Script | Low      | Print the file header of the script that calls this function.
-| *aspect*                                | Script | Utility  | Manage the aspects that are common to functions.
-| *link:The-'bail'-Command[bail]*         | Prompt | High     | Generate kill statements for all processes but the current terminal.
-| *link:The-'cache'-Command[cache]*       | Script | High     | Manage cache files across other components.
-| *clr*                                   | Script | Medium   | Colorize text, either the whole line, or within a line.
-| *link:The-'confirm'-Command[confirm]*   | Script | Medium   | Return 0 or 1 based on user confirmation.
-| *crypto*                                | Demo   | High     | Encode and decode using various cryptography and encoding tools.
-| *link:The-'dfx'-Command[dfx]*           | Prompt | Low      | The 'df' command with a more readable format.
-| *dir*                                   | Prompt | Low      | Directory listing in various forms.
-| *link:The-'evalx'-Command[evalx]*       | Script | High     | The 'eval' wrapper, mostly to echo the command first.
-| *grepx*                                 | Prompt | Low      | Make using grep faster, easier, and vividly colorized.
-| *jams*                                  | Prompt | Low      | List the commands of the JamAratus system and their descriptions.
-| *g*                                     | Prompt | Medium   | The 'git' wrapper.
-| *krb*                                   | Prompt | Low      | Manage Kerberos.  (kinit, klist, kdestroy)
-| *link:The-'line1'-Command[line1]*       | Script | Medium   | Print a line the width of the screen and an optional message.
-| *link:The-'line2'-Command[line2]*       | Script | Low      | Print a short line and optional message after the 'line1' command.
-| *popdx*                                 | Script | Low      | The 'popd' wrapper, mostly to hide the echo to stdout.
-| *prompt*                                | Prompt | High     | Run some other function in prompt mode.
-| *pushdx*                                | Script | Low      | The 'pushd' wrapper, mostly to hide the echo to stdout.
-| *pyx*                                   | Prompt | Low      | Program in a popular language that was designed for the masses.
-| *readonlyx*                             | Both   | Low      | Make a variable writable that had been set to read-only.
-| *s3*                                    | Both   | High     | Manage S3 on AWS.
-| *link:The-'scr'-Command[scr]*           | Prompt | High     | Manage screen preferences, such as size and line wrap.
-| *snow*                                  | Both   | Medium   | Manage Snowflake, the cloud-based relational database.
-| *usage*                                 | Script | Low      | Print P1 in the 'usage' message format.
+| Command                                   | Nature | Coolness | Description
+| *link:The-'action'-Command[action]*       | Script | Low      | Print text in the color that tells the user to take an action.
+| *link:The-'announce'-Command[announce]*   | Script | Low      | Print the file header of the script that calls this function.
+| *aspect*                                  | Script | Utility  | Manage the aspects that are common to functions.
+| *link:The-'bail'-Command[bail]*           | Prompt | High     | Generate kill statements for all processes but the current terminal.
+| *link:The-'cache'-Command[cache]*         | Script | High     | Manage cache files across other components.
+| *clr*                                     | Script | Medium   | Colorize text, either the whole line, or within a line.
+| *link:The-'confirm'-Command[confirm]*     | Script | Medium   | Return 0 or 1 based on user confirmation.
+| *crypto*                                  | Demo   | High     | Encode and decode using various cryptography and encoding tools.
+| *link:The-'dfx'-Command[dfx]*             | Prompt | Low      | The 'df' command with a more readable format.
+| *dir*                                     | Prompt | Low      | Directory listing in various forms.
+| *link:The-'evalx'-Command[evalx]*         | Script | High     | The 'eval' wrapper, mostly to echo the command first.
+| *grepx*                                   | Prompt | Low      | Make using grep faster, easier, and vividly colorized.
+| *jams*                                    | Prompt | Low      | List the commands of the JamAratus system and their descriptions.
+| *g*                                       | Prompt | Medium   | The 'git' wrapper.
+| *krb*                                     | Prompt | Low      | Manage Kerberos.  (kinit, klist, kdestroy)
+| *link:The-'line1'-Command[line1]*         | Script | Medium   | Print a line the width of the screen and an optional message.
+| *link:The-'line2'-Command[line2]*         | Script | Low      | Print a short line and optional message after the 'line1' command.
+| *popdx*                                   | Script | Low      | The 'popd' wrapper, mostly to hide the echo to stdout.
+| *prompt*                                  | Prompt | High     | Run some other function in prompt mode.
+| *pushdx*                                  | Script | Low      | The 'pushd' wrapper, mostly to hide the echo to stdout.
+| *pyx*                                     | Prompt | Low      | Program in a popular language that was designed for the masses.
+| *link:The-'readonlyx'-Command[readonlyx]* | Both   | Low      | Make a variable writable that had been set to read-only.
+| *s3*                                      | Both   | High     | Manage S3 on AWS.
+| *link:The-'scr'-Command[scr]*             | Prompt | High     | Manage screen preferences, such as size and line wrap.
+| *snow*                                    | Both   | Medium   | Manage Snowflake, the cloud-based relational database.
+| *usage*                                   | Script | Low      | Print P1 in the 'usage' message format.
 |===
 
 *The 'help' Parameter* - Each command has 'help' as a reserved argument to its first parameter, such as "evalx help".  Run any command with 'help' to see how it works.
