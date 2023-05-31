@@ -94,7 +94,7 @@ The full list of commands is shown.  Click the link to see the help text and oth
 | *s3*                                      | Both   | High     | Manage S3 on AWS.
 | *link:The-'scr'-Command[scr]*             | Prompt | High     | Manage screen preferences, such as size and line wrap.
 | *snow*                                    | Both   | Medium   | Manage Snowflake, the cloud-based relational database.
-| *usage*                                   | Script | Low      | Print P1 in the 'usage' message format.
+| *link:The-'usage'-Command[usage]*         | Script | Low      | Print P1 in the 'usage' message format.
 |===
 
 *The 'help' Parameter* - Each command has 'help' as a reserved argument to its first parameter, such as "evalx help".  Run any command with 'help' to see how it works.
