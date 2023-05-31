@@ -90,6 +90,7 @@ The full list of commands is shown.  Click the link to see the help text and oth
 | *prompt*                                | Prompt | High     | Run some other function in prompt mode.
 | *pushdx*                                | Script | Low      | The 'pushd' wrapper, mostly to hide the echo to stdout.
 | *pyx*                                   | Prompt | Low      | Program in a popular language that was designed for the masses.
+| *readonlyx*                             | Both   | Low      | Make a variable writable that had been set to read-only.
 | *s3*                                    | Both   | High     | Manage S3 on AWS.
 | *link:The-'scr'-Command[scr]*           | Prompt | High     | Manage screen preferences, such as size and line wrap.
 | *snow*                                  | Both   | Medium   | Manage Snowflake, the cloud-based relational database.
