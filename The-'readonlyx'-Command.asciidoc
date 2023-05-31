@@ -1,0 +1,38 @@
+link:Home#commands[Command List]
+
+# Help Text
+
+`> readonlyx help`
+
+```
+Make a variable writable that had been set to read-only.
+
+    The 'readonly' command makes a variable read only.  There is no direct
+    way to make that same variable writable again.  There is a complicated
+    way to make it writable, and that is what this command does.
+
+    This may come up in an environment where the administrators would like
+    to control the environment, but you believe you can be responsible with
+    the consequences of making it writable again and changing it.
+
+
+Examples:
+
+    foo=bar
+    readonly foo
+    foo=new # Returns: bash: foo: readonly variable.  And does not set it.
+    readonlyx write foo
+    foo=new
+    echo new # Returns: new.  Because it was successfully written to.
+
+
+Usage: readonlyx <action:help> # Where action is:
+
+    help   Help by showing these instructions.
+    list   List read-only variables.  To see which to make writable.
+    write  <var>  Make <var> a writable variable.
+
+```
+
+# Video
+Not yet produced.
