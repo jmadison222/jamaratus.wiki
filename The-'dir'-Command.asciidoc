@@ -1,0 +1,25 @@
+link:Home#commands[Command List]
+
+# Help Text
+
+`> dir help`
+
+```
+List directory contents with common filters and sort orders.
+
+    There are a thousand ways to replace 'ls' and all of its cryptic
+    parameters with a 'dir' command.  Hopefully this is the best one you
+    will ever encounter.  :-)
+
+Usage: dir <action:> # Where action is:
+
+    dir   List the directories in this directory.
+    help  Help by showing these instructions.
+    size  List from smallest to largest: -lShr.
+    time  List from oldest to newest: -ltr.
+    *     <glob>  Show directory listing for <glob>.  [default]
+
+```
+
+# Video
+Not yet produced.
