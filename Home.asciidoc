@@ -114,6 +114,13 @@ If the commands don't work, there may be missing system dependencies or settings
 
 *Naming conflicts* - If the name of any JamAratus command conflicts with another command in your system, go into the `_*.sh` file with the corresponding name, and on the fourth line of the script, rename the function.  It's up to you if you want to rename the file itself--that doesn't matter.
 
+-- Design Decisions
+
+Tradeoffs are the essence of design.  Some design choices were made that impact the user experience, your ability to customize these scripts, the maintainability of them over time, and so on.  These tradeoffs are discussed here.
+
+*Positional Reserved-Word Parameters* - All commands work on positional parameters, and it is common, particularly for the first parameter, to use very common words.  The very valuable strength of this is that in 99+% of cases, this makes thinking and typing very simple and fast.  That simplicity and speed contributes heavily to the core intent of this system to increase your personal efficiency.  The happily accepted weakness of this design is that in a small percentage of cases, you might have wanted those words for yourself.  You're asked to give that up and figure out a work around.  For example, if you wanted to use the "line1" command with "help" as your literal banner, and you did "line1 help", you wouldn't get the banner, you'd get the help screen.  Or if you wanted to use "dir" for a file you call "time", you'd instead get a directory listing in order of time.  In both those cases, and other rare ones like that, you'd have to find some other thing to do.  Usually, it's not to hard.  And such cases are so very rare that we accept them for the huge up-side of having fast, simple parameters to the command library.
+
+
 ---
 == About the Name
 
