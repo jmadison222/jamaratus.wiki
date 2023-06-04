@@ -78,7 +78,7 @@ The full list of commands is shown.  Click the link to see the help text and oth
 | *link:The-'confirm'-Command[confirm]*     | Script | Medium   | Return 0 or 1 based on user confirmation.
 | *crypto*                                  | Demo   | High     | Encode and decode using various cryptography and encoding tools.
 | *link:The-'dfx'-Command[dfx]*             | Prompt | Low      | The 'df' command with a more readable format.
-| *dir*                                     | Prompt | Low      | Directory listing in various forms.
+| *link:The='dir'-Command[dir]*             | Prompt | Low      | List directory contents with common filters and sort orders.
 | *link:The-'evalx'-Command[evalx]*         | Script | High     | The 'eval' wrapper, mostly to echo the command first.
 | *grepx*                                   | Prompt | Low      | Make using grep faster, easier, and vividly colorized.
 | *jams*                                    | Prompt | Low      | List the commands of the JamAratus system and their descriptions.
