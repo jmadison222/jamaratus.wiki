@@ -20,7 +20,7 @@ Examples:
     > action "Cycle your session to pick up the changes."
     Cycle your session to pick up the changes.
 
-Usage: action <action:star> # Where action is:
+Usage: action <action:*> # Where action is:
 
     help  Help by showing these instructions.
     *     Print the message given in the first parameter.  [default]
