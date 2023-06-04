@@ -114,7 +114,8 @@ If the commands don't work, there may be missing system dependencies or settings
 
 *Naming conflicts* - If the name of any JamAratus command conflicts with another command in your system, go into the `_*.sh` file with the corresponding name, and on the fourth line of the script, rename the function.  It's up to you if you want to rename the file itself--that doesn't matter.
 
--- Design Decisions
+---
+== Design Decisions
 
 Tradeoffs are the essence of design.  Some design choices were made that impact the user experience, your ability to customize these scripts, the maintainability of them over time, and so on.  These tradeoffs are discussed here.
 
