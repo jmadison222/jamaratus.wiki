@@ -1,5 +1,7 @@
 link:Home#commands[Command List]
 
+*Print text in the color that tells the user to take an action.*
+
 # Example
 
 image:https://github.com/jmadison222/jamaratus/assets/8136741/6e0be29a-cd42-4991-a07e-d95d144a0ccf[width=720]
