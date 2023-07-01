@@ -1,4 +1,5 @@
 *Print text in the color that tells the user to take an action.*
+
 ---
 
 link:Home#commands[Command List]
