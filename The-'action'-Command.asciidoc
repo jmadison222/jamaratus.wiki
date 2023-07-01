@@ -2,7 +2,7 @@ link:Home#commands[Command List]
 
 # Example
 
-image:https://github.com/jmadison222/jamaratus/assets/8136741/7f656c2d-35d4-40b3-8d09-6f46a626129a[]
+image:https://github.com/jmadison222/jamaratus/assets/8136741/6e0be29a-cd42-4991-a07e-d95d144a0ccf[]
 
 # Help Text
 
