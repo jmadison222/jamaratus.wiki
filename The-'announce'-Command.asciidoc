@@ -1,10 +1,10 @@
-link:Home#commands[Command List]
+*Print the file header of the script that calls this function.*  
+
+link:Home#commands[See All Commands]
 
 # Example
 
-image:https://github.com/jmadison222/jamaratus/assets/8136741/ab5922d8-73bf-421e-84ed-a7f1c03330c7)[]
-
-
+image:https://github.com/jmadison222/jamaratus/assets/8136741/ab5922d8-73bf-421e-84ed-a7f1c03330c7)[width=720]
 
 # Help Text
 
