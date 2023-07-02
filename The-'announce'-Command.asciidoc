@@ -43,5 +43,4 @@ Usage: announce <action:> # Where action is:
 
 ```
 
-# Video
-Not yet produced.
+---
