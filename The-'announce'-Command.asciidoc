@@ -37,9 +37,10 @@ Examples:
     ######################################################################
     Hello World!
 
-Usage: announce <action:> # Where action is:
+Usage: announce <action:<self>> # Where action is:
 
-    help  Help by showing these instructions.
+    <self>  This command finds the file it's in by itself.  [default]
+    help    Help by showing these instructions.
 
 ```
 
