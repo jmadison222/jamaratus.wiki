@@ -1,5 +1,11 @@
 link:Home#commands[Command List]
 
+# Example
+
+image:https://github.com/jmadison222/jamaratus/assets/8136741/ab5922d8-73bf-421e-84ed-a7f1c03330c7)[]
+
+
+
 # Help Text
 
 `> announce help`
