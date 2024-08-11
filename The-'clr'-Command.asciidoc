@@ -26,4 +26,5 @@ Usage: clr <action:help> # Where action is:
     *     Print using the two or three character code.
 
 ```
+
 ---
