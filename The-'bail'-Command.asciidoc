@@ -1,4 +1,6 @@
-link:Home#commands[Command List]
+*Generate kill statements for all processes but the current terminal.*
+
+link:Home#commands[See All Commands]
 
 # Example
 
