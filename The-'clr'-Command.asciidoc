@@ -4,7 +4,7 @@ link:Home#commands[See All Commands]
 
 # Example
 
-None.
+image:https://github.com/user-attachments/assets/486dfbce-dbfe-4a30-b604-45efdddf09c7[]
 
 # Help Text
 
