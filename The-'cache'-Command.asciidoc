@@ -1,4 +1,4 @@
-link:Home#commands[Command List]
+link:Home#commands[See All Commands]
 
 # Example
 
