@@ -1,3 +1,5 @@
+*Manage cache files across other components.*
+
 link:Home#commands[See All Commands]
 
 # Example
