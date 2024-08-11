@@ -1,4 +1,4 @@
-*TBD.*  
+*Colorize text, either the whole line, or within a line.*
 
 link:Home#commands[See All Commands]
 
