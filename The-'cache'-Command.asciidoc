@@ -1,5 +1,9 @@
 link:Home#commands[Command List]
 
+# Example
+
+image:https://github.com/user-attachments/assets/538423b9-98cd-42df-bbb5-2baf7405b467[]
+
 # Help Text
 
 `> cache help`
@@ -32,6 +36,3 @@ Usage: cache <action:help> # Where action is:
     unset    Delete the cache file for <item> for the <sol>ution.
 
 ```
-
-# Video
-Not yet produced.
