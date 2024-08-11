@@ -25,6 +25,23 @@ Manage cache files at the user account level on the current server.
     The [value] can be blank as a legitimate value to store.  Do this with
     quotes so there is no ambiguity.
 
+
+Examples:
+
+    cache get foo bar # Returns: Cache not found for foo bar.
+    cache default foo bar one
+    cache get foo bar # Returns: one
+    cache set foo bar two
+    cache get foo bar # Returns: two
+    cache default foo bar three # Note it doesn't overwrite.
+    cache get foo bar # Returns: two
+    cache set foo bar # Clears the value, but keeps the key.
+    cache get foo bar # Returns: <blank>
+    cache unset foo bar # Clears the key too.
+    # This next one sounds negative, but it's actually what we want.
+    cache get foo bar # Returns: Cache not found for foo bar.
+
+
 Usage: cache <action:help> # Where action is:
 
     default  <sol> <item> [value]  Set the cache but don't overwrite it.
@@ -33,6 +50,6 @@ Usage: cache <action:help> # Where action is:
     get      <sol> <item>  Get the <value> stored in <item> for the <sol>ution.
     set      <sol> <item> [value]  Put the <value> as the <item> for the <sol>ution.
     show     [sol]  Show cache files and contents filtered on [sol].
-    unset    Delete the cache file for <item> for the <sol>ution.
+    unset    <sol> <item>  Delete the cache file for <item> for the <sol>ution.
 
 ```
