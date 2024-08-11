@@ -1,5 +1,8 @@
 link:Home#commands[Command List]
 
+# Example
+Not yet available.
+
 # Help Text
 
 `> action bail`
@@ -46,6 +49,3 @@ Usage: bail <action:list> # Where action is:
     list  List the commands to kill all but the current terminal.  [default]
 
 ```
-
-# Video
-Not yet produced.
