@@ -3,15 +3,10 @@
 // Move the help paragraph to a different section now that the commands are at the top.
 // Move to heading level two.
 
-:sectnums:
 :toc: macro
 :toc-title:
 :toclevels: 1
-:tip-caption: :bulb:
-:note-caption: :information_source:
-:important-caption: :heavy_exclamation_mark:
-:caution-caption: :warning:
-:warning-caption: :fire:
+:sectnums:
 
 toc::[] 
 
