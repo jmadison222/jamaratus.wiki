@@ -15,7 +15,7 @@
 
 toc::[] 
 
----
+--
 == Installation
 
 On a robust system, you might have all the system dependencies in place, so let's just jump right in.  If it doesn't work by jumping right in, see the System Dependencies section below.
