@@ -8,7 +8,7 @@ image:https://github.com/user-attachments/assets/39d41fa0-a7e3-4383-8e8c-6ece638
 
 # Help Text
 
-`> action bail`
+`> bail help`
 
 ```
 Generate kill statements for all processes but the current terminal.
