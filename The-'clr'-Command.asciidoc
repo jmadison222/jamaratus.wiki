@@ -6,6 +6,9 @@ link:Home#commands[See All Commands]
 
 image:https://github.com/user-attachments/assets/486dfbce-dbfe-4a30-b604-45efdddf09c7[]
 
+image:https://github.com/user-attachments/assets/73c997c9-e989-4e96-9898-d83189295339[]
+
+
 # Help Text
 
 `> clr help`
