@@ -73,9 +73,13 @@ The full list of commands is shown.  Click the link to see the help text and oth
 | *link:The-'clr'-Command[clr]*             | Script | Medium   | Colorize text, either the whole line, or within a line.
 | *link:The-'confirm'-Command[confirm]*     | Script | Medium   | Return 0 or 1 based on user confirmation.
 | *crypto*                                  | Demo   | High     | Encode and decode using various cryptography and encoding tools.
+| *datafile*                                |        |          |
 | *link:The-'dfx'-Command[dfx]*             | Prompt | Low      | The 'df' command with a more readable format.
 | *link:The='dir'-Command[dir]*             | Prompt | Low      | List directory contents with common filters and sort orders.
+| *dock*                                    |        |          |
 | *link:The-'evalx'-Command[evalx]*         | Script | High     | The 'eval' wrapper, mostly to echo the command first.
+| *firewall*                                |        |          |
+| *g*                                       |        |          |
 | *grepx*                                   | Prompt | Low      | Make using grep faster, easier, and vividly colorized.
 | *jams*                                    | Prompt | Low      | List the commands of the JamAratus system and their descriptions.
 | *g*                                       | Prompt | Medium   | The 'git' wrapper.
@@ -83,6 +87,7 @@ The full list of commands is shown.  Click the link to see the help text and oth
 | *link:The-'line1'-Command[line1]*         | Script | Medium   | Print a line the width of the screen and an optional message.
 | *link:The-'line2'-Command[line2]*         | Script | Low      | Print a short line and optional message after the 'line1' command.
 | *popdx*                                   | Script | Low      | The 'popd' wrapper, mostly to hide the echo to stdout.
+| *ports*                                   |        |          |
 | *prompt*                                  | Prompt | High     | Run some other function in prompt mode.
 | *pushdx*                                  | Script | Low      | The 'pushd' wrapper, mostly to hide the echo to stdout.
 | *pyx*                                     | Prompt | Low      | Program in a popular language that was designed for the masses.
@@ -92,6 +97,7 @@ The full list of commands is shown.  Click the link to see the help text and oth
 | *snow*                                    | Both   | Medium   | Manage Snowflake, the cloud-based relational database.
 | *to*                                      | Prompt | High     | Move to directory locations based on cached names.
 | *link:The-'usage'-Command[usage]*         | Script | Low      | Print P1 in the 'usage' message format.
+| *watchx*                                  |        |          |
 |===
 
 *The 'help' Parameter* - Each command has 'help' as a reserved argument to its first parameter, such as "evalx help".  Run any command with 'help' to see how it works.
