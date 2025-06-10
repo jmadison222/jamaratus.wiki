@@ -1,5 +1,9 @@
 link:Home#commands[Command List]
 
+# Example
+
+Working on it...
+
 # Help Text
 
 `> dfx help`
@@ -19,5 +23,4 @@ Usage: dfx [action] # Where action is:
 
 ```
 
-# Video
-Not yet produced.
+---
