@@ -1,5 +1,10 @@
 link:Home#commands[Command List]
 
+# Example
+
+Working on it...
+
+
 # Help Text
 
 `> scr help`
@@ -34,5 +39,4 @@ Usage: scr <action:help> # Where action is:
     wrap  (on|off) Set screen wrapping on or off.  Off trucates.
 ```
 
-# Video
-Not yet produced.
+---
