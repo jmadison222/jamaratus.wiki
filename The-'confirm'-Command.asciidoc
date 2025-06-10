@@ -1,5 +1,9 @@
 link:Home#commands[Command List]
 
+# Example
+
+Working on it...
+
 # Help Text
 
 `> confirm help`
@@ -24,6 +28,3 @@ Usage: confirm <action:ask> # Where action is:
     help  Help by showing these instructions.
 
 ```
-
-# Video
-Not yet produced.
