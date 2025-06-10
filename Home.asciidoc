@@ -75,7 +75,7 @@ The full list of commands is shown.  Click the link to see the help text and oth
 | *crypto*                                  | Demo   | High     | Encode and decode using various cryptography and encoding tools.
 | *datafile*                                |        |          |
 | *link:The-'dfx'-Command[dfx]*             | Prompt | Low      | The 'df' command with a more readable format.
-| *link:The='dir'-Command[dir]*             | Prompt | Low      | List directory contents with common filters and sort orders.
+| *link:The-'dir'-Command[dir]*             | Prompt | Low      | List directory contents with common filters and sort orders.
 | *dock*                                    |        |          |
 | *link:The-'evalx'-Command[evalx]*         | Script | High     | The 'eval' wrapper, mostly to echo the command first.
 | *firewall*                                |        |          |
