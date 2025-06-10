@@ -1,5 +1,10 @@
 link:Home#commands[Command List]
 
+# Example
+
+Working on it...
+
+
 # Help Text
 
 `> readonlyx help`
@@ -34,5 +39,4 @@ Usage: readonlyx <action:help> # Where action is:
 
 ```
 
-# Video
-Not yet produced.
+---
