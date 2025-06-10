@@ -28,3 +28,5 @@ Usage: confirm <action:ask> # Where action is:
     help  Help by showing these instructions.
 
 ```
+
+---
